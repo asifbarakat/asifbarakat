@@ -89,7 +89,7 @@
   <!-- Left Identity (Untouched 2-Line Layout) -->
   <text x="48" y="82" class="name">Asif Barakat Chowdhury</text>
   <text x="48" y="116" class="role">
-    SQA Engineer Intern @ <tspan class="org">AppifyLab</tspan> <tspan class="sep"> // </tspan> CSE Graduate @ <tspan class="org">Leading University</tspan>
+    SQA Engineer @ <tspan class="org">AppifyLab</tspan> <tspan class="sep"> // </tspan> CSE Graduate @ <tspan class="org">Leading University</tspan>
   </text>
 
   <!-- Right Telemetry Chart Slot -->
